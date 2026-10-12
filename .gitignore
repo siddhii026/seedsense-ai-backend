@@ -1,0 +1,14 @@
+# Python environments and cache
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+
+# Local database and secrets
+seedsense_users.db
+.env
+
+# Training data and intermediate artifacts
+*.csv
+*.npz
+*.npy
