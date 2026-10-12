@@ -25,8 +25,11 @@ DATABASE_PATH = Path(
 )
 
 
+
 def initialize_database():
+    DATABASE_PATH.parent.mkdir(parents=True, exist_ok=True)
     connection = sqlite3.connect(DATABASE_PATH)
+
 
     try:
         connection.execute(
